@@ -1,0 +1,26 @@
+
+{
+  "name": "vankleff-solana-hunter-backend",
+  "version": "2.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js",
+    "check": "node --check src/config.js && node --check src/state.js && node --check src/risk.js && node --check src/scan.js && node --check src/execute.js && node --check src/monitor.js && node --check src/ws.js && node --check src/server.js"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.95.3",
+    "bs58": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "ws": "^8.18.0"
+  },
+  "overrides": {
+    "jayson": "5.1.0"
+  }
+}
